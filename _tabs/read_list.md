@@ -6,6 +6,9 @@ order: 4
 
 ## 2026
 
+0. A Little Life 
+: Hanya Yanagihara, 2015
+
 0. Death on the Nile
 : Agatha Christie, 1937
 

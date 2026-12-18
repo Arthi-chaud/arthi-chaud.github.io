@@ -6,6 +6,6 @@ pkgs.mkShell {
     ruby
     jekyll
     bibtex-tidy
-    ltex-ls
+    ltex-ls-plus
   ];
 }
